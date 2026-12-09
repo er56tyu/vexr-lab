@@ -1,0 +1,4 @@
+[submodule "c2"]
+	path = c2
+	url = https://github.com/er56tyu/roott.git
+	branch = main
